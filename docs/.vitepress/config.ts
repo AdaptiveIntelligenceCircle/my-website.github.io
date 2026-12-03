@@ -4,7 +4,7 @@ export default defineConfig({
   title: 'Adaptive Intelligence Circle',
   description: 'Independent ethical coordination infrastructure — pre-Covenant',
   // Bắt buộc với https://adaptiveintelligencecircle.github.io/
-  base: '/',
+  base: '/my-website.github.io/',
 
   lang: 'en-US',
   cleanUrls: true,
