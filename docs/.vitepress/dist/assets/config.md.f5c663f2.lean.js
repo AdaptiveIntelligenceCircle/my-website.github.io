@@ -1,0 +1,1 @@
+import{_ as s,c as n,o as a,a as o}from"./app.7ca788d7.js";const A=JSON.parse('{"title":"VitePress Config","description":"","frontmatter":{},"headers":[],"relativePath":"config.md"}'),e={name:"config.md"},p=o("",3),l=[p];function t(c,r,i,D,F,y){return a(),n("div",null,l)}const d=s(e,[["render",t]]);export{A as __pageData,d as default};

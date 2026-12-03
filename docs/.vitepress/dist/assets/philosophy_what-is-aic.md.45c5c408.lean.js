@@ -1,0 +1,1 @@
+import{_ as e,c as i,o as t,a}from"./app.7ca788d7.js";const m=JSON.parse('{"title":"What is AIC?","description":"","frontmatter":{},"headers":[],"relativePath":"philosophy/what-is-aic.md"}'),s={name:"philosophy/what-is-aic.md"},n=a("",7),r=[n];function c(l,o,h,p,d,_){return t(),i("div",null,r)}const A=e(s,[["render",c]]);export{m as __pageData,A as default};

@@ -1,0 +1,1 @@
+import{_ as e,c as n,o as t,a}from"./app.7ca788d7.js";const p=JSON.parse('{"title":"HMN - Human Meaning Network","description":"","frontmatter":{},"headers":[],"relativePath":"ecosystem/hmn.md"}'),o={name:"ecosystem/hmn.md"},s=a("",4),i=[s];function r(c,m,l,_,h,d){return t(),n("div",null,i)}const g=e(o,[["render",r]]);export{p as __pageData,g as default};

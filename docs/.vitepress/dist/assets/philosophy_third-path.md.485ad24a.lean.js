@@ -1,0 +1,1 @@
+import{_ as e,c as t,o as a,a as i}from"./app.7ca788d7.js";const T=JSON.parse('{"title":"The Third Path","description":"","frontmatter":{},"headers":[],"relativePath":"philosophy/third-path.md"}'),r={name:"philosophy/third-path.md"},h=i("",8),n=[h];function l(o,s,c,d,p,_){return a(),t("div",null,n)}const m=e(r,[["render",l]]);export{T as __pageData,m as default};
