@@ -1,6 +1,6 @@
 <script setup>
 import { computed } from 'vue'
-import { useData } from 'vitepress'
+import { useData, withBase } from 'vitepress'
 import AICNav from './components/AICNav.vue'
 import AICFooter from './components/AICFooter.vue'
 import AICHome from './components/AICHome.vue'
@@ -26,7 +26,7 @@ const isHome = computed(() => page.value.relativePath === 'index.md')
       </div>
 
       <div v-else class="reading document-page">
-        <a href="/" class="document-back">← Back to the circle</a>
+        <a :href="withBase('/')" class="document-back">← Back to the circle</a>
         <Content />
       </div>
     </main>

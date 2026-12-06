@@ -1,7 +1,9 @@
 <script setup>
+import {withBase} from 'vitepress' 
 import AICIcon from './AICIcon.vue'
 import AICNetwork from './AICNetwork.vue'
 
+const siteHref = (href) => href.startsWith('http') ? href : withBase(href) 
 const pillars = [
   { number: '01', icon: 'shield', title: 'Ethics at the kernel.', text: 'Not a policy layer added after launch. Refusal, audit, and fail-closed constraints belong near the point of authorization.', tag: 'ETHICAL BY ARCHITECTURE', href: '/technology/' },
   { number: '02', icon: 'network', title: 'Agency stays human.', text: 'Intelligence should expand human agency, not replace it. Meaning-critical decisions remain human-gated, even as systems evolve.', tag: 'HUMAN MEANING NETWORK', href: '/ecosystem/hmn' },
@@ -29,8 +31,8 @@ const projects = [
         <h1 id="hero-title">Intelligence,<br>with a <em>conscience.</em></h1>
         <p class="hero-description">An independent initiative building ethical coordination infrastructure for a world where humans and intelligent systems evolve together.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="/philosophy/">Explore our philosophy <AICIcon /></a>
-          <a class="text-link" href="/technology/">Discover the architecture <AICIcon name="northeast" /></a>
+          <a class="button button-primary" :href="withBase('/philosophy')">Explore our philosophy <AICIcon /></a>
+          <a class="text-link" :href="withBase('/technology')>Discover the architecture <AICIcon name="northeast" /></a>
         </div>
         <div class="hero-footnote"><span class="short-line"></span> From the Global South. For a shared world.</div>
       </div>
@@ -41,7 +43,7 @@ const projects = [
       <div class="container status-strip-inner">
         <span class="status-label"><span class="status-dot"></span> OPEN BY DESIGN</span>
         <span>Non-profit oriented <b>/</b> Open-source foundations <b>/</b> Human-gated meaning</span>
-        <a href="/Roadmap">Pre-Covenant · In development <AICIcon name="northeast" /></a>
+        <a :href="withBase('/Roadmap')">Pre-Covenant · In development <AICIcon name="northeast" /></a>
       </div>
     </div>
 
@@ -85,14 +87,14 @@ const projects = [
       <div class="project-list">
         <a v-for="project in projects" :key="project.name" :href="project.href" target="_blank" rel="noopener noreferrer" class="project-row"><span class="eyebrow">{{ project.type }}</span><h3>{{ project.name }}</h3><p>{{ project.text }}</p><span class="project-arrow"><AICIcon name="northeast" /></span></a>
       </div>
-      <div class="ecosystem-footnote">Independent projects. Shared ethical foundations. <a href="/ecosystem/">See how they connect <AICIcon /></a></div>
+      <div class="ecosystem-footnote">Independent projects. Shared ethical foundations. <a :href="withBase('/ecosystem')">See how they connect <AICIcon /></a></div>
     </section>
 
     <section class="invitation-section container">
       <p class="eyebrow"><span class="status-dot"></span> AN OPEN INVITATION</p>
       <h2>The future is not a spectator sport.<br><em>Bring your perspective.</em></h2>
       <p>We’re looking for thoughtful builders, researchers, and knowledge<br class="desktop-break"> companions. Not more noise. More substance.</p>
-      <a href="/Contribute" class="button button-primary">Find your way to contribute <AICIcon name="northeast" /></a>
+      <a :href="withBase('/Contribute')" class="button button-primary">Find your way to contribute <AICIcon name="northeast" /></a>
       <span class="invitation-note">No token grants authority. No partner owns the protocol.</span>
     </section>
   </div>
