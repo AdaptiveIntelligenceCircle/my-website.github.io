@@ -5,7 +5,7 @@ export default defineConfig({
   description: 'Independent ethical coordination infrastructure — pre-Covenant',
   // Bắt buộc với https://adaptiveintelligencecircle.github.io/
 // Github ACtions sets this for the project site-URL 
-  base: '/',
+  base: '/my-website.github.io',
   lang: 'en-US',
   cleanUrls: true,
 
